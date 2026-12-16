@@ -1,0 +1,8 @@
+{
+"name":"Side A music studio",
+"image":"mcr.microsoft.com/devcontainers/javascript-node:24",
+"forwardPorts":[8787],
+"portsAttributes":{"8787":{"label":"Side A","onAutoForward":"openBrowser"}},
+"postCreateCommand":"cd music-producer && npm ci",
+"postStartCommand":"cd music-producer && (npm run build && node codespace.mjs) > /tmp/side-a.log 2>&1 &"
+}

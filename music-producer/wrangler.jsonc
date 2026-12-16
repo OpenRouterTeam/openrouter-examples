@@ -1,0 +1,8 @@
+{
+ "name":"music-producer",
+ "main":"worker/index.mjs",
+ "compatibility_date":"2026-10-01",
+ "assets":{"directory":"./dist","binding":"ASSETS","run_worker_first":true},
+ "durable_objects":{"bindings":[{"name":"SESSIONS","class_name":"StudioSession"}]},
+ "migrations":[{"tag":"v1","new_sqlite_classes":["StudioSession"]}]
+}
