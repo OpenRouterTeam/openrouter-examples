@@ -1,0 +1,195 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font:
+    16px/1.48 system-ui,
+    sans-serif;
+  color: #faf5eb;
+  background: #111013;
+  color-scheme: dark;
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+main {
+  max-width: 1010px;
+  margin: auto;
+  padding: 24px clamp(14px, 4vw, 46px) 64px;
+}
+header,
+.row,
+h1,
+button,
+a,
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  margin-bottom: 24px;
+}
+header span,
+small {
+  color: #bcb6b5;
+}
+header form {
+  margin-left: auto;
+}
+h1,
+h2 {
+  letter-spacing: -0.045em;
+  font-weight: 650;
+}
+h1 {
+  font-size: 30px;
+  margin-right: 6px;
+}
+h1 svg {
+  color: #ff835c;
+}
+h2 {
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.15;
+  margin: 12px 0;
+}
+.vinyl {
+  display: block;
+  width: 100%;
+  height: clamp(235px, 32vw, 326px);
+  border-radius: 16px;
+}
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
+button,
+a,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+a {
+  cursor: pointer;
+  padding: 10px 16px;
+  border-radius: 25px;
+  background: #2d292e;
+  border: 1px solid #464148;
+  font-weight: 550;
+  font-size: 15px;
+  text-decoration: none;
+  justify-content: center;
+}
+a:hover,
+button:hover {
+  filter: brightness(1.18);
+}
+.primary,
+.talk {
+  color: #1b120e;
+  background: #ff916a;
+  border-color: transparent;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+button[aria-pressed="true"] {
+  background: #faf5eb;
+  color: #1d1820;
+}
+.quiet {
+  background: none;
+}
+.switch {
+  gap: 0;
+  background: #29262a;
+  border-radius: 25px;
+  padding: 3px;
+}
+.switch button {
+  background: none;
+  border: 0;
+}
+section,
+details {
+  margin-top: 22px;
+}
+.row {
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.controls {
+  justify-content: space-between;
+}
+input,
+textarea {
+  background: #211e23;
+  border: 1px solid #514c51;
+  border-radius: 12px;
+  padding: 14px;
+  min-width: 0;
+}
+input {
+  flex: 1;
+}
+textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin: 20px 0 8px;
+}
+p {
+  color: #ded8d4;
+  max-width: 68ch;
+}
+small {
+  font-size: 14px;
+}
+.intro {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+.intro a {
+  margin-top: 6px;
+}
+summary {
+  cursor: pointer;
+}
+.notes {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding-top: 14px;
+}
+[role="alert"] {
+  color: #ffac8f;
+  margin: 12px 0;
+}
+@media (max-width: 520px) {
+  .talk {
+    width: 100%;
+  }
+  header span {
+    display: none;
+  }
+  .switch {
+    width: 100%;
+  }
+  .switch button {
+    flex: 1;
+  }
+  .row small {
+    width: 100%;
+  }
+}
