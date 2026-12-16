@@ -4,6 +4,12 @@ A standalone voice-directed music studio. The Cloudflare Worker serves the brows
 
 ## Try it
 
+[Open the studio in GitHub Codespaces](https://github.com/codespaces/new?repo=666505577&ref=feat%2Fmusic-producer&devcontainer_path=.devcontainer%2Fmusic-producer%2Fdevcontainer.json). Create the codespace, then open Side A on the Ports tab if it doesn’t open automatically. Use the sample to try playback without signing in. Sign in with OpenRouter for live voice and generation.
+
+To personalize it, change the producer instructions in `src/coaching.ts`, the record animation in `src/Turntable.tsx`, or the cover direction in `src/generation.ts`. Run `npm run build` and refresh.
+
+## Run locally
+
 Use Node 24 and npm in this directory.
 
 ```sh

@@ -19,8 +19,9 @@ const random = () => encode(crypto.getRandomValues(new Uint8Array(32)));
 
 export async function handle(request, env, upstream) {
   const url = new URL(request.url);
-  const { pathname, origin, searchParams } = url;
-  const secure = url.protocol === "https:";
+  const { pathname, searchParams } = url;
+  const origin = env.CODESPACE_ORIGIN || url.origin;
+  const secure = origin.startsWith("https://");
   if (!secure && !["localhost", "127.0.0.1"].includes(url.hostname))
     return fail(403);
   const prefix = secure ? "__Host-" : "";

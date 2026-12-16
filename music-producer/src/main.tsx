@@ -320,6 +320,7 @@ function App() {
           <a className="primary" href="/login">
             Sign in with OpenRouter
           </a>
+          <a href="/sample.html">Try a sample without signing in</a>
           <small>
             Choose your workspace and spending limit on OpenRouter. Sessions
             last one hour.

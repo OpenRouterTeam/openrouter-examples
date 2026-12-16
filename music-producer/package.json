@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "esbuild src/main.tsx --bundle --minify --jsx=automatic --outdir=dist && cp public/* dist/",
+    "build": "esbuild src/main.tsx src/sample.tsx --bundle --minify --jsx=automatic --outdir=dist && cp public/* dist/",
     "dev": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
     "check": "tsc --noEmit",
